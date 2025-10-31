@@ -1,26 +1,41 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Colors */
+
+  --color-moderate-red-300: oklch(0.65 0.1 30);
+  --color-moderate-red-600: oklch(0.55 0.18 25);
+
+  --color-reddish-brown-600: oklch(0.55 0.12 35);
+
+  --color-burnt-orange-100: oklch(0.96 0.03 45);
+  --color-burnt-orange-300: oklch(0.75 0.08 45);
+  --color-burnt-orange-500: oklch(0.75 0.15 45);
+
+  --color-wafer-100: oklch(0.88 0.02 50);
+  --color-wafer-300: oklch(0.8 0.04 50);
+  --color-wafer-500: oklch(0.55 0.035 50);
+
+  --color-warm-orange-50: oklch(0.96 0.02 55);
+  --color-warm-orange-100: oklch(0.95 0.025 55);
+  --color-warm-orange-200: oklch(0.92 0.04 55);
+  --color-warm-orange-500: oklch(0.72 0.14 55);
+
+  --color-grayish-orange-25: oklch(0.99 0.005 60);
+  --color-grayish-orange-50: oklch(0.97 0.015 60);
+  --color-grayish-orange-100: oklch(0.94 0.025 65);
+  --color-grayish-orange-800: oklch(0.35 0.04 40);
+
+  --color-shady-orange-50: oklch(0.98 0.008 70);
+  --color-shady-orange-300: oklch(0.7 0.12 70);
+
+  --color-dark-gold-400: oklch(0.8 0.12 85);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  font-size: 1vw;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-shady-orange-50 text-grayish-orange-800 font-sans;
 }

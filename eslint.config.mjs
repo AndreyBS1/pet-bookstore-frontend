@@ -21,10 +21,11 @@ const eslintConfig = defineConfig([
 
       // Disabled
       'import/prefer-default-export': 'off',
-      'jsx-a11y/control-has-associated-label': 'off',
       'react/jsx-one-expression-per-line': 'off',
       'react/jsx-props-no-spreading': 'off',
       'react-refresh/only-export-components': 'off',
+      'jsx-a11y/control-has-associated-label': 'off',
+      'jsx-a11y/alt-text': 'off',
 
       // Warning
       '@typescript-eslint/no-empty-object-type': 'warn',
